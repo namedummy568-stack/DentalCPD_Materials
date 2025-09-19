@@ -3,6 +3,8 @@
 ## Introduction
 This module provides an overview of the ethical principles and professional conduct expected of dental professionals, as outlined by the General Dental Council (GDC). Adherence to these guidelines ensures patient safety, maintains public trust, and upholds the integrity of the dental profession.
 
+This update incorporates the latest GDC guidelines for 2024.
+
 ## Ethical Principles
 Dental professionals are expected to act in the best interests of their patients, demonstrating integrity, honesty, and respect. Key ethical principles include:
 - **Patient Autonomy**: Respecting a patient's right to make informed decisions about their own care.
